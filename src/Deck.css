@@ -1,0 +1,27 @@
+.Deck {
+  text-align: center;
+  padding: 24px;
+}
+
+.Deck-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.Deck-controls button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.Deck-controls button:disabled {
+  cursor: default;
+}
+
+.Deck-cardarea {
+  position: relative;
+  width: 180px;
+  height: 252px;
+  margin: 65px auto;
+}
